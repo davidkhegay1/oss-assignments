@@ -14,7 +14,7 @@ Each folder holds one assignment: the Python source plus its output (a markdown 
 | Multivariate optimization (gradient descent vs. SciPy) | [`multivar_optimization`](multivar_optimization) | Rosenbrock path plot |
 | WDBC classification (SVM) | [`wdbc_classification`](wdbc_classification) | confusion matrix and scatter plot |
 | WDBC classification with cross-validation | [`wdbc_classification_cv`](wdbc_classification_cv) | test accuracy 0.981 |
-| Object detection (YOLOv5) | [`object_detection`](object_detection) | detection results |
+| Object detection (YOLOv5 in Google Colab) | [`object_detection`](object_detection) | detection screenshots |
 
 ## Results at a glance
 
@@ -45,5 +45,6 @@ Each folder holds one assignment: the Python source plus its output (a markdown 
 
 ## Running
 
-Python 3 with `numpy`, `matplotlib`, `scipy` and `scikit-learn`. The class-score scripts read
-`data/class_score_kr.csv` and `data/class_score_en.csv` relative to the folder they run in.
+Python 3 with `numpy`, `matplotlib`, `scipy` and `scikit-learn`. Run each script from inside its own
+folder (for example `cd class_score_plot` then `python class_score_plot.py`): the class-score folders
+carry their own copy of `data/class_score_kr.csv` and `data/class_score_en.csv`.
